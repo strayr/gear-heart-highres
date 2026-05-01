@@ -50,10 +50,7 @@ translate([30,40,0])rotate([0,0,30])gear1(R1[1]);
 translate([80,-10,0])rotate([0,0,-150])gear1(R1[2]);
 translate([30,-10,0])rotate([0,0,-120])gear2(R1[2]);
 translate([-30,-30,0])rotate([0,0,-120])gear2(R1[3]);
-translate([-80,-30,0])difference(){
-	rotate([0,0,30])gear1(R1[3]);
-	translate([0,-6,48-rf1*cp])rotate([35,0,0])rotate([0,0,180])monogram();
-}
+translate([-80,-30,0])rotate([0,0,30])gear1(R1[3]);
 translate([10,-45,rf1*cp])center();
 for(i=[0:7])translate([35+9*i,-45,0])pinpeg();
 }
